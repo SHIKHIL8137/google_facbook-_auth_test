@@ -1,0 +1,29 @@
+/* Component Styles */
+.user-profile-image {
+  border-radius: 50%;
+  border: 2px solid #e5e7eb;
+}
+
+.dashboard-container {
+  min-height: calc(100vh - 4rem);
+}
+
+.navbar {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.user-info-card {
+  transition: box-shadow 0.3s ease;
+}
+
+.user-info-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.logout-button {
+  transition: background-color 0.2s ease;
+}
+
+.logout-button:hover {
+  transform: translateY(-1px);
+}
